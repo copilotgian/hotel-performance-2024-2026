@@ -45,11 +45,11 @@ Conducting this preliminary exploration in Excel surfaced the core business patt
 ## Root Cause Analysis
 ### <i>The Core Problem: Overall occupancy sits at 16.70%, leaving more than 80% of annual room capacity unused.</i>
 
-<b>Root Cause 1 — Heavy Seasonal Drop in Foreign Travelers: </b> Demand relies heavily on Foreign guests, who peak between December and March (522–564 room nights/month) before dropping sharply in September (144) and October (133). Local guest demand remains relatively flat year-round (~100–215 room nights/month) and cannot offset the international off-peak slowdown.
+<b>Root Cause 1 — Heavy Seasonal Drop in Foreign Travelers: </b> Demand relies heavily on Foreign guests, who peak between December and March (522–564 room nights/month) before dropping sharply in September (144) and October (133). Local guest demand remains relatively flat year-round (~100–215 room nights/month), which isn't enough to make up the gap.
 
-<b> Root Cause 2 — Over-Reliance on Third-Party OTAs:</b> Booking.com and Agoda generate the largest share of reservations, while the Direct Website lags behind. Because third-party OTAs charge commission fees on every booking, this channel mix compresses net profit margins even as top-line revenue grows.
+<b> Root Cause 2 — Over-Reliance on Third-Party OTAs:</b> Booking.com and Agoda generate the largest share of reservations, while the Direct Website lags behind. Because third-party OTAs charge commission fees on every booking, we keep less profit from each stay even when total sales go up.
 
-<b>Root Cause 3 — Concentration in Lower-Rate Standard Rooms:</b> Standard Queen (1,135 bookings) and Deluxe King (900 bookings) account for over two-thirds of total volume, while higher-ADR rooms like the Executive Penthouse and Family Suite see minimal bookings—capping average revenue per reservation.
+<b>Root Cause 3 — Concentration in Lower-Rate Standard Rooms:</b> Standard Queen (1,135 bookings) and Deluxe King (900 bookings) account for over two-thirds of total volume, while higher-ADR rooms like the Executive Penthouse and Family Suite see minimal bookings, which limits how much we earn per guest.
 
 ## Key Insights 
 <b>Overall Revenue & Occupancy Gap:</b> Across 2024–2025 and 2025–2026, the property recorded 2,968 total bookings and $1.43M in total revenue ($1,433,701), while overall occupancy sits at 16.70%—meaning most room capacity remains unused across the year.
