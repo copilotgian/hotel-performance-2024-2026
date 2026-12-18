@@ -10,7 +10,7 @@ You can add your data on the top with the plus sign.
 ## Project Summary
 Focusing on hotel room sales and booking trends, this analysis evaluates information regarding reservation in terms of room type, seasonal demand, and guest origin (local and foreign). The primary goal of this analysis it to identify recurring patterns across these segments and translate them into actionable strategies that can enhance sales, strengthen marketing effectiveness, increase occupancy, and improve profit margins.
 
-<img width="1161" height="603" alt="2024_2026" src="https://github.com/user-attachments/assets/53b743ab-c595-40eb-8187-358ab77dee48" />
+<img width="1185" height="578" alt="2024_2026" src="https://github.com/user-attachments/assets/afc15f91-ec3e-4695-aa84-dac0250725bf" />
 
 ## Problem Statements and Core Question
 <b>Occupancy</b>: Currently, overall occupancy has been 16.7% over the past two years. This should be at least 25%.
