@@ -63,18 +63,22 @@ Conducting this preliminary exploration in Excel surfaced the core business patt
 ## Actionable Recommendations
 ### Shift Demand Toward Direct Website Bookings
 <b>Recommendation:</b> Offer small direct-booking perks—such as complimentary breakfast, flexible check-in/out, or repeat-guest discounts—exclusively on the Direct Website.
+
 <i> Why:</i> Because Booking.com and Agoda lead booking volume, commission fees reduce net profit on every reservation. Moving even a modest share of repeat guests to the Direct Website helps protect profit margins toward the 30% direct-booking target.
 
 ### Run Targeted Local Staycation Promos During September–October
 <b>Recommendation:</b> Launch localized weekend or staycation packages specifically in September and October.
+
 <i>Why:</i> Foreign travel drops sharply during those two months, pulling overall occupancy down to 16.70%. Because local guests maintain steadier baseline demand throughout the year, targeted local promotions can fill empty rooms in the low season without discounting peak-season rates.
 
 ### Introduce Pre-Arrival Suite Upsells in Peak Months
 <b>Recommendation:</b> Offer pre-arrival room upgrade options moving Standard Queen ($109 ADR) and Deluxe King ($156 ADR) guests into Premier Ocean View ($213), Family Suite ($271), or Executive Penthouse ($407) rooms during high-demand months (December–March).
+
 <i>Why:</i> Standard and Deluxe rooms represent 2,035 of 2,968 bookings (~69%), while suites earn two to nearly four times as much per night. Upselling existing bookings boosts revenue per stay without needing extra rooms.
 
 ### Re-Engage Mid-Tier Channels (Expedia, Corporate, Walk-In, Airbnb)
 <b>Recommendation:</b> Review rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
+
 <i>Why:</i> Diversifying beyond the top two OTAs reduces single-channel dependency and helps lift overall occupancy from 16.70% toward the 25% target.
 
 
