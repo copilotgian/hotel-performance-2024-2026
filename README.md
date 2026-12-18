@@ -37,7 +37,31 @@ Built helper forumlas and summary checks in Columns U to AL of the Excel workboo
 
 Conducting this preliminary exploration in Excel surfaced the core business patterns later highlighted in Power BI—specifically the December–March peak season, the September–October slowdown, and the property's heavy reliance on OTAs like Booking.com and Agoda.
 
+### 3. Data Transformation and Visualization (Power BI)
+<b>Power Query & Data Modeling:</b> Imported the cleaned Excel dataset into Power BI, validated field data types (currency for revenue, percentages for occupancy, whole numbers for bookings), and applied visual-level filters to exclude `"Unknown"` entries.
+
+<b>KPIs:</b> Created core measures to track Total Revenue ($1.43M), Occupancy Rate (16.70%), Total Bookings (2,968), and Average Daily Rate (ADR) by room type. 
+
+## Root Cause Analysis
+### The Core Problem: Overall occupancy sits at 16.70%, leaving more than 80% of annual room capacity unused.
+
+<b>Root Cause 1 — Heavy Seasonal Drop in Foreign Travelers: </b> Demand relies heavily on Foreign guests, who peak between December and March (522–564 room nights/month) before dropping sharply in September (144) and October (133). Local guest demand remains relatively flat year-round (~100–215 room nights/month) and cannot offset the international off-peak slowdown.
+
+<b> Root Cause 2 — Over-Reliance on Third-Party OTAs:</b> Booking.com and Agoda generate the largest share of reservations, while the Direct Website lags behind. Because third-party OTAs charge commission fees on every booking, this channel mix compresses net profit margins even as top-line revenue grows.
+
+<b>Root Cause 3 — Concentration in Lower-Rate Standard Rooms:</b> Standard Queen (1,135 bookings) and Deluxe King (900 bookings) account for over two-thirds of total volume, while higher-ADR rooms like the Executive Penthouse and Family Suite see minimal bookings—capping average revenue per reservation.
+
 ## Key Insights 
+<b>Overall Revenue & Occupancy Gap:</b> Across 2024–2025 and 2025–2026, the property recorded 2,968 total bookings and $1.43M in total revenue ($1,433,701), while overall occupancy sits at 16.70%—meaning most room capacity remains unused across the year.
+
+<b>Steady Year-Over-Year Revenue Growth:</b> Annual revenue rose by roughly 10%, from $682.77K in 2024–2025 to $750.93K in 2025–2026, showing positive top-line momentum even with low overall occupancy.
+
+<b>Strong Seasonality Driven by Foreign Guests:</b> Monthly room nights peak between December and March (with foreign arrivals reaching over 500 room nights in peak months: 522 in January, 561 in March, and 564 in December) and drop sharply in September and October (with local nights falling to 137 in October). Local guests stay much more consistent year-round (~137–310 room nights/month).
+
+<b>Heavy Reliance on Third-Party OTAs:</b> Booking.com is the #1 booking platform overall, followed by Agoda. Together, third-party OTAs and non-direct channels generate far more volume than the Direct Website, leaving profit margins exposed to commission fees.
+
+<b>Volume vs. High-ADR Room Mix:</b> Standard Queen (1,135 bookings, $384,092) and Deluxe King (900 bookings, $412,237) drive over two-thirds of total booking volume (2,035 of 2,968 bookings) and over half of total revenue, despite having the lowest Average Daily Rates ($109 and $156). Meanwhile, Executive Penthouse ($407 ADR, 111 bookings) and Family Suite ($271 ADR, 278 bookings) command the highest nightly rates at lower booking volume.
+
 ## Actionable Recommendations
 
 
