@@ -26,11 +26,9 @@ This dataset is synthetically generated using AI, modeled on real-world booking 
 ### 1. Data Cleaning and Preprocessing (Microsoft Excel)
 Handled missing or "Unknown" entries by auditing raw hotel booking records and filtering out `"Unknown"` values across guest types, booking platforms, and trend lines to prevent incomplete records from distorting visualizations.
 
-### Standardized text and categories
-Enforced consistent naming and spelling across booking platforms (Booking.com, Agoda, Direct Website), room types (Standard Queen, Deluxe King, etc.), and project years (2024–2025 and 2025–2026) so Power BI would not split identical categories into duplicates.
+<b>Standardized text and categories:</b> Enforced consistent naming and spelling across booking platforms (Booking.com, Agoda, Direct Website), room types (Standard Queen, Deluxe King, etc.), and project years (2024–2025 and 2025–2026) so Power BI would not split identical categories into duplicates.
 
-### Validated data types
-Verified that revenue, booking counts, room nights, and check-in dates were properly formatted as numerical and date values to ensure accurate aggregations and monthly time-series calculations. 
+Validated data types</b>: Verified that revenue, booking counts, room nights, and check-in dates were properly formatted as numerical and date values to ensure accurate aggregations and monthly time-series calculations. 
 
 ### 2. Exploratory Data Analysis (Microsoft Excel)
 Built helper forumlas and summary checks in Columns U to AL of the Excel workbook to explore the raw booking data before designing the dashboard. Specifically, I segmented bookings by Project Year (2024–2025 vs. 2025–2026), separated Foreign and Local guest segments, tracked monthly room nights, and validated revenue and Average Daily Rate (ADR) across room categories.
@@ -43,7 +41,7 @@ Conducting this preliminary exploration in Excel surfaced the core business patt
 <b>KPIs:</b> Created core measures to track Total Revenue ($1.43M), Occupancy Rate (16.70%), Total Bookings (2,968), and Average Daily Rate (ADR) by room type. 
 
 ## Root Cause Analysis
-### The Core Problem: Overall occupancy sits at 16.70%, leaving more than 80% of annual room capacity unused.
+### <i>The Core Problem: Overall occupancy sits at 16.70%, leaving more than 80% of annual room capacity unused.</i>
 
 <b>Root Cause 1 — Heavy Seasonal Drop in Foreign Travelers: </b> Demand relies heavily on Foreign guests, who peak between December and March (522–564 room nights/month) before dropping sharply in September (144) and October (133). Local guest demand remains relatively flat year-round (~100–215 room nights/month) and cannot offset the international off-peak slowdown.
 
@@ -63,6 +61,21 @@ Conducting this preliminary exploration in Excel surfaced the core business patt
 <b>Volume vs. High-ADR Room Mix:</b> Standard Queen (1,135 bookings, $384,092) and Deluxe King (900 bookings, $412,237) drive over two-thirds of total booking volume (2,035 of 2,968 bookings) and over half of total revenue, despite having the lowest Average Daily Rates ($109 and $156). Meanwhile, Executive Penthouse ($407 ADR, 111 bookings) and Family Suite ($271 ADR, 278 bookings) command the highest nightly rates at lower booking volume.
 
 ## Actionable Recommendations
+### Shift Demand Toward Direct Website Bookings
+<b>Recommendation:</b> Offer small direct-booking perks—such as complimentary breakfast, flexible check-in/out, or repeat-guest discounts—exclusively on the Direct Website.
+<i> Why:</i> Because Booking.com and Agoda lead booking volume, commission fees reduce net profit on every reservation. Moving even a modest share of repeat guests to the Direct Website helps protect profit margins toward the 30% direct-booking target.
+
+### Run Targeted Local Staycation Promos During September–October
+<b>Recommendation:</b> Launch localized weekend or staycation packages specifically in September and October.
+<i>Why:</i> Foreign travel drops sharply during those two months, pulling overall occupancy down to 16.70%. Because local guests maintain steadier baseline demand throughout the year, targeted local promotions can fill empty rooms in the low season without discounting peak-season rates.
+
+### Introduce Pre-Arrival Suite Upsells in Peak Months
+<b>Recommendation:</b> Offer pre-arrival room upgrade options moving Standard Queen ($109 ADR) and Deluxe King ($156 ADR) guests into Premier Ocean View ($213), Family Suite ($271), or Executive Penthouse ($407) rooms during high-demand months (December–March).
+<i>Why:</i> Standard and Deluxe rooms represent 2,035 of 2,968 bookings (~69%), while suites earn two to nearly four times as much per night. Upselling existing bookings boosts revenue per stay without needing extra rooms.
+
+### Re-Engage Mid-Tier Channels (Expedia, Corporate, Walk-In, Airbnb)
+<b>Recommendation:</b> Review rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
+<i>Why:</i> Diversifying beyond the top two OTAs reduces single-channel dependency and helps lift overall occupancy from 16.70% toward the 25% target.
 
 
 
