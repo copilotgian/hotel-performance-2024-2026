@@ -62,16 +62,16 @@ Conducting this preliminary exploration in Excel surfaced the core business patt
 
 ## Actionable Recommendations
 ### Shift Demand Toward Direct Website Bookings
-<b>Recommendation:</b> Offer small direct-booking perks, such as complimentary breakfast, flexible check-in/out, or returning-guest discounts—exclusively on the Direct Website.
+Offer small direct-booking perks, such as complimentary breakfast, flexible check-in/out, or returning-guest discounts—exclusively on the Direct Website.
 
 ### Run Local Promos During September–October
-<b>Recommendation:</b> Offer weekend or staycation promos aimed for locals, specifically for September and October.
+Offer weekend or staycation promos aimed for locals, specifically for September and October.
 
 ### Offer Easy Room Upgrades Before Check-in during Busy Months
-<b>Recommendation:</b> Offer room upgrade options moving Standard Queen ($109 ADR) and Deluxe King ($156 ADR) guests into Premier Ocean View ($213), Family Suite ($271), or Executive Penthouse ($407) rooms during high-demand months (December–March).
+Offer room upgrade options moving Standard Queen ($109 ADR) and Deluxe King ($156 ADR) guests into Premier Ocean View ($213), Family Suite ($271), or Executive Penthouse ($407) rooms during high-demand months (December–March).
 
 ### Grow Smaller Booking Channels (Expedia, Corporate, Walk-In, Airbnb)
-<b>Recommendation:</b> Review and update rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
+Review and update rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
 
 
 
