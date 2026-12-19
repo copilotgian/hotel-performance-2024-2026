@@ -1,7 +1,7 @@
 # Hotel Performance (2024-2026)
 
 ## Project Summary
-Focusing on hotel room sales and booking trends, this analysis evaluates information regarding reservation in terms of room type, seasonal demand, and guest origin (local and foreign). The primary goal of this analysis it to identify recurring patterns across these segments and translate them into actionable strategies that can enhance sales, strengthen marketing effectiveness, increase occupancy, and improve profit margins.
+This analysis evaluates information regarding reservation in terms of room type, seasonal demand, and guest origin (local and foreign), while focusing on hotel room sales and booking trends for a 17-room boutique hotel. The primary goal of this analysis is to identify recurring patterns across these segments and translate them into actionable strategies that can enhance sales, strengthen marketing effectiveness, increase occupancy, and improve profit margins.
 
 ## Problem Statements and Core Question
 #### Occupancy
