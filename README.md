@@ -66,16 +66,16 @@ Booking.com is the #1 booking platform overall (750 bookings), followed by Agoda
 Standard Queen and Deluxe King drive over two-thirds of total booking volume and over half of total revenue, despite having the lowest Average Daily Rates. Meanwhile, Executive Penthouse and Family Suite command the highest nightly rates at lower booking volume.
 
 ## Actionable Recommendations
-#### Shift Demand Toward Direct Website Bookings
-Offer small direct-booking perks, such as complimentary breakfast, flexible check-in/out, or returning-guest discounts—exclusively on the Direct Website.
+#### Shift Demand Toward Direct Website Bookin
+Launch exclusive direct-booking perks (complimentary breakfast, flexible check-in/out, or a 10% returning-guest discount) on the Direct Website to increase direct website bookings from 17% to at least 30% and reduce OTA commission fees, within the next 12 months (by the end of 2026–2027).
 
 #### Run Local Promos During September–October
-Offer weekend or staycation promos aimed for locals, specifically for September and October.
+Launch targeted weekend and staycation packages for local guests in September and October to increase room nights during the slow season by 15%–20% and help push annual occupancy from 65% toward 70%+, measured at the end of October 2027.
 
 #### Offer Easy Room Upgrades Before Check-in during Busy Months
-Offer room upgrade options moving Standard Queen and Deluxe King guests into Premier Ocean View, Family Suite, or Executive Penthouse rooms during high-demand months (December–March).
+Send automated pre-check-in upgrade offers (discounted step-ups from Standard Queen and Deluxe King into Premier Ocean View, Family Suite, or Executive Penthouse) to convert at least 10% of standard-room bookings into higher-tier rooms during December–March (peak season 2026–2027).
 
 #### Grow Smaller Booking Channels (Expedia, Corporate, Walk-In, Airbnb)
-Review and update rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
+Standardize pricing, update listings, and roll out midweek corporate/long-stay packages on Expedia, Corporate, Walk-In, and Airbnb to boost secondary-channel bookings by 15% and rely less on Booking.com and Agoda within 6 to 12 months.
 
 
