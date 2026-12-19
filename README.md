@@ -73,7 +73,7 @@ Across 2024–2025 and 2025–2026, the property recorded 2,968 total bookings a
 #### Steady Year-Over-Year Revenue Growth
 Annual revenue rose by roughly 7%, from ₱12,130K in 2024–2025 to ₱13,013K in 2025–2026, showing positive top-line momentum even with low overall occupancy.
 
-KEY INSIGHT GUEST
+<img width="263" height="182" alt="key insight guest type" src="https://github.com/user-attachments/assets/baad7a58-8c1d-4fad-8af6-169bab573eff" />
 
 #### Strong Seasonality Driven by Foreign Guests
 Monthly room nights peak around December and dip in September–October. On the Guest Type donut chart (excluding Unknown), Local guests represent 64% (1.82K) and Foreign guests represent 36% (1.03K) of the 2.8K segmented total.  Local guests stay much more consistent year-round.
@@ -85,14 +85,23 @@ Booking.com is the #1 booking platform overall (750 bookings), followed by Agoda
 Standard Queen and Deluxe King drive over two-thirds of total booking volume and over half of total revenue, despite having the lowest Average Daily Rates. Meanwhile, Executive Penthouse and Family Suite command the highest nightly rates at lower booking volume.
 
 ## Actionable Recommendations
-#### Shift Demand Toward Direct Website Bookin
+
+<img width="462" height="230" alt="reco direct website" src="https://github.com/user-attachments/assets/e88497d0-a725-4621-a64c-0f260a9d0392" />
+
+#### Shift Demand Toward Direct Website Bookings
 Launch exclusive direct-booking perks (complimentary breakfast, flexible check-in/out, or a 10% returning-guest discount) on the Direct Website to increase direct website bookings from 17% to at least 30% and reduce OTA commission fees, within the next 12 months (by the end of 2026–2027).
+
+<img width="1004" height="284" alt="reco locals" src="https://github.com/user-attachments/assets/07919f64-d1a2-4e49-ab29-36faac171cfb" />
 
 #### Run Local Promos During September–October
 Launch targeted weekend and staycation packages for local guests in September and October to increase room nights during the slow season by 15%–20% and help push annual occupancy from 65% toward 70%+, measured at the end of October 2027.
 
+<img width="685" height="237" alt="reco peal upgrades" src="https://github.com/user-attachments/assets/b3ed151c-2df6-408d-8616-9b2ccf90e1e8" />
+
 #### Offer Easy Room Upgrades Before Check-in during Busy Months
 Send automated pre-check-in upgrade offers (discounted step-ups from Standard Queen and Deluxe King into Premier Ocean View, Family Suite, or Executive Penthouse) to convert at least 10% of standard-room bookings into higher-tier rooms during December–March (peak season 2026–2027).
+
+<img width="688" height="237" alt="root cause 3" src="https://github.com/user-attachments/assets/8ad22112-a7ba-4b3d-b9d1-ba11b12b4cb2" />
 
 #### Grow Smaller Booking Channels (Expedia, Corporate, Walk-In, Airbnb)
 Standardize pricing, update listings, and roll out midweek corporate/long-stay packages on Expedia, Corporate, Walk-In, and Airbnb to boost secondary-channel bookings by 15% and rely less on Booking.com and Agoda within 6 to 12 months.
