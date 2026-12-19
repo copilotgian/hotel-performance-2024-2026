@@ -10,7 +10,7 @@ This analysis evaluates information regarding reservation in terms of room type,
 Currently, overall occupancy has been an average of 65% over the past two years. The target occupancy for 2026–2027 should be at least 70.0%.
 
 #### Booking Channels
-Nearly 67% of tracked bookings come from third-party online travel agencies (OTAs), led by Booking.com and Agoda, while non-OTA bookings reach 33%, leaving our Direct Website bookings at just 17%. Direct website bookings should be at least 30% to protect profit margins from commission fees. 
+Nearly 67% of tracked bookings come from third-party online travel agencies (OTAs), led by Booking.com and Agoda, while non-OTA bookings reach 33%, leaving our Direct Website bookings at just 17%. Increasing direct website bookings to at least 30% will help protect profit margins from OTA commission fees. 
 
 #### Annual revenue
 Annual net revenue, which includes food and beverage (F&B) ancillary spend, grew by 7.3%,  from $674K to $723K and should reach at least $800K+ as occupancy increases past 70% for the following year.
@@ -25,47 +25,45 @@ This dataset is synthetically generated using AI, modeled on real-world booking 
 #### Data Cleaning and Preprocessing (Microsoft Excel)
 Handled missing or "Unknown" entries by auditing raw hotel booking records and filtering out `"Unknown"` values across guest types, booking platforms, and trend lines to prevent incomplete records from distorting visualizations.
 
-Enforced consistent naming and spelling across booking platforms (Booking.com, Agoda, Direct Website), room types (Standard Queen, Deluxe King, etc.), and project years (2024–2025 and 2025–2026) so Power BI would not split identical categories into duplicates.
+Enforced consistent naming and spelling across booking platforms (Booking.com, Agoda, Expedia, Airbnb, Corporate, Walk-in, and Direct Website), room types (Standard Queen, Deluxe King, Premier Ocean View, Family Suite, and Executive Penthouse), and project years (2024–2025 and 2025–2026) so that Power BI would not split identical categories into duplicates.
 
 Verified that revenue, booking counts, room nights, and check-in dates were properly formatted as numerical and date values to ensure accurate aggregations and monthly time-series calculations. 
 
 #### Exploratory Data Analysis (Microsoft Excel)
-Built helper forumlas and summary checks in Columns U to AL of the Excel workbook to explore the raw booking data before designing the dashboard. Specifically, I segmented bookings by Project Year (2024–2025 vs. 2025–2026), separated Foreign and Local guest segments, tracked monthly room nights, and validated revenue and Average Daily Rate (ADR) across room categories.
-
-Conducting this preliminary exploration in Excel surfaced the core business patterns later highlighted in Power BI—specifically the December–March peak season, the September–October slowdown, and the property's heavy reliance on OTAs like Booking.com and Agoda.
+Built helper formulas and summary checks in Columns U to AL of the Excel workbook to explore the raw booking data before designing the dashboard. Specifically, I segmented bookings by Project Year (2024–2025 vs. 2025–2026), separated Foreign and Local guest segments, tracked monthly room nights, and validated revenue and Average Daily Rate (ADR) across room categories.
 
 #### Data Transformation and Visualization (Power BI)
-<b>Power Query & Data Modeling:</b> Imported the cleaned Excel dataset into Power BI, validated field data types (currency for revenue, percentages for occupancy, whole numbers for bookings), and applied visual-level filters to exclude `"Unknown"` entries.
+<b>Power Query & Data Modeling:</b> Imported the cleaned Excel dataset into Power BI, validated and changed field data types (currency for revenue, percentages for occupancy, whole numbers for bookings), and applied visual-level filters to exclude `"Unknown"` entries on the Guest Type donut visual.
 
-<b>KPIs:</b> Created core measures to track Total Revenue ($1.43M), Occupancy Rate (16.70%), Total Bookings (2,968), and Average Daily Rate (ADR) by room type. 
+<b>KPIs & Visuals:</b> Created core measures and visuals to track Total Revenue (₱25.14M), Occupancy Rate (65%), Total Bookings (2,968), Top Room Type (Standard Queen), primary Booking Platform (Booking.com), Average Daily Rate (ADR) by room type, Annual Revenue, and a Foreign vs. Local Guest Type donut chart (2.8K classified bookings: 63.9% Local / 36.1% Foreign, excluding Unknown).
 
 ## Root Cause Analysis
-<i>The Core Problem: Overall occupancy sits at 16.70%, leaving more than 80% of annual room capacity unused.</i>
+<i>The Core Problem: Overall occupancy sits at 65%, leaving more than 35% of annual room capacity unused and room for stronger channel and rate optimization.</i>
 
 #### Heavy Seasonal Drop in Foreign Travelers
-Demand relies heavily on Foreign guests, who peak between December and March (522–564 room nights/month) before dropping sharply in September (144) and October (133). Local guest demand remains relatively flat year-round (~100–215 room nights/month), which isn't enough to make up the gap.
+Demand relies heavily on Foreign guests, with room nights peaking between December and March before dropping sharply in September and October. Local guest demand is more consistent through-out the year, yet remains relatively flat and isn't enough to offset seasonal dips.
 
 #### Over-Reliance on Third-Party OTAs
 Booking.com and Agoda generate the largest share of reservations, while the Direct Website lags behind. Because third-party OTAs charge commission fees on every booking, we keep less profit from each stay even when total sales go up.
 
 #### Concentration in Lower-Rate Standard Rooms
-Standard Queen (1,135 bookings) and Deluxe King (900 bookings) account for over two-thirds of total volume, while higher-ADR rooms like the Executive Penthouse and Family Suite see minimal bookings, which limits how much we earn per guest.
+Standard Queen and Deluxe King account for over two-thirds of total volume, while higher-ADR rooms like the Executive Penthouse and Family Suite see minimal bookings, which limits how much we earn per guest.
 
 ## Key Insights 
 #### Overall Revenue & Occupancy Gap
-Across 2024–2025 and 2025–2026, the property recorded 2,968 total bookings and $1.43M in total revenue ($1,433,701), while overall occupancy sits at 16.70%—meaning most room capacity remains unused across the year.
+Across 2024–2025 and 2025–2026, the property recorded 2,968 total bookings and ₱25.14M in total revenue (₱25,143,552.28), while overall occupancy sits at 65%—showing solid baseline demand alongside room capacity that can still be captured.
 
 #### Steady Year-Over-Year Revenue Growth
-Annual revenue rose by roughly 10%, from $682.77K in 2024–2025 to $750.93K in 2025–2026, showing positive top-line momentum even with low overall occupancy.
+Annual revenue rose by roughly 7%, from ₱12,130K in 2024–2025 to ₱13,013K in 2025–2026, showing positive top-line momentum even with low overall occupancy.
 
 #### Strong Seasonality Driven by Foreign Guests
-Monthly room nights peak between December and March (with foreign arrivals reaching over 500 room nights in peak months: 522 in January, 561 in March, and 564 in December) and drop sharply in September and October (with local nights falling to 137 in October). Local guests stay much more consistent year-round (~137–310 room nights/month).
+Monthly room nights peak around December and dip in September–October. On the Guest Type donut chart (excluding Unknown), Local guests represent 64% (1.82K) and Foreign guests represent 36% (1.03K) of the 2.8K segmented total.  Local guests stay much more consistent year-round.
 
 #### Heavy Reliance on Third-Party OTAs
-Booking.com is the #1 booking platform overall, followed by Agoda. Together, third-party OTAs and non-direct channels generate far more volume than the Direct Website, leaving profit margins exposed to commission fees.
+Booking.com is the #1 booking platform overall (750 bookings), followed by Agoda (654). Together, third-party OTAs and non-direct channels generate far more volume than the Direct Website (499), leaving profit margins exposed to commission fees.
 
 #### Volume vs. High-ADR Room Mix
-Standard Queen (1,135 bookings, $384,092) and Deluxe King (900 bookings, $412,237) drive over two-thirds of total booking volume (2,035 of 2,968 bookings) and over half of total revenue, despite having the lowest Average Daily Rates ($109 and $156). Meanwhile, Executive Penthouse ($407 ADR, 111 bookings) and Family Suite ($271 ADR, 278 bookings) command the highest nightly rates at lower booking volume.
+Standard Queen and Deluxe King drive over two-thirds of total booking volume and over half of total revenue, despite having the lowest Average Daily Rates. Meanwhile, Executive Penthouse and Family Suite command the highest nightly rates at lower booking volume.
 
 ## Actionable Recommendations
 #### Shift Demand Toward Direct Website Bookings
@@ -75,10 +73,9 @@ Offer small direct-booking perks, such as complimentary breakfast, flexible chec
 Offer weekend or staycation promos aimed for locals, specifically for September and October.
 
 #### Offer Easy Room Upgrades Before Check-in during Busy Months
-Offer room upgrade options moving Standard Queen ($109 ADR) and Deluxe King ($156 ADR) guests into Premier Ocean View ($213), Family Suite ($271), or Executive Penthouse ($407) rooms during high-demand months (December–March).
+Offer room upgrade options moving Standard Queen and Deluxe King guests into Premier Ocean View, Family Suite, or Executive Penthouse rooms during high-demand months (December–March).
 
 #### Grow Smaller Booking Channels (Expedia, Corporate, Walk-In, Airbnb)
 Review and update rate parity, corporate or long-stay packages, and booking visibility on secondary channels.
-
 
 
