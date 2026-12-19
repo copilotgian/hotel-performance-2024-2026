@@ -3,6 +3,8 @@
 ## Project Summary
 This analysis evaluates information regarding reservation in terms of room type, seasonal demand, and guest origin (local and foreign), while focusing on hotel room sales and booking trends for a 17-room boutique hotel. The primary goal of this analysis is to identify recurring patterns across these segments and translate them into actionable strategies that can enhance sales, strengthen marketing effectiveness, increase occupancy, and improve profit margins.
 
+<img width="1148" height="629" alt="2024-2026" src="https://github.com/user-attachments/assets/58d8e8ca-5a1d-4f35-87e7-402f4d74aa55" />
+
 ## Problem Statements and Core Question
 #### Occupancy
 Currently, overall occupancy has been 16.7% over the past two years. This should be at least 25%.
