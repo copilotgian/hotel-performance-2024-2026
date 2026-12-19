@@ -7,13 +7,13 @@ This analysis evaluates information regarding reservation in terms of room type,
 
 ## Problem Statements and Core Question
 #### Occupancy
-Currently, overall occupancy has been 16.7% over the past two years. This should be at least 25%.
+Currently, overall occupancy has been an average of 65% over the past two years. The target occupancy for 2026–2027 should be at least 70.0%.
 
 #### Booking Channels
-Over 80% of bookings come from third-party online travel agencies (OTAs) rather than our direct website. Direct website bookings should be at least 30% to protect profit margins.
+Nearly 67% of tracked bookings come from third-party online travel agencies (OTAs), led by Booking.com and Agoda, while non-OTA bookings reach 33%, leaving our Direct Website bookings at just 17%. Direct website bookings should be at least 30% to protect profit margins from commission fees. 
 
 #### Annual revenue
-Annual revenue grew by 10% (682k to 750k) and should reach at least 850k by 2027.
+Annual net revenue, which includes food and beverage (F&B) ancillary spend, grew by 7.3%,  from $674K to $723K and should reach at least $800K+ as occupancy increases past 70% for the following year.
 
 #### Core question
 The main question this dashboard answers is how the hotel can bring in more revenue, keep more profit from bookings, and fill more rooms during slower months.
